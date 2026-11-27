@@ -47,6 +47,16 @@ I recommend adding `Hires prompt` and `Hires negative prompt` to disregarded fie
 ### Remove line breaks and extra whitespace
 Removes unnecessary whitespace like duplicate spaces, and replaces line breaks with commas. (Does not create duplicate commas if there is already a comma before or after a line break)
 
+### Wildcard files (`++name`)
+Uses the `.txt` files of the `sd-dynamic-prompts-neo` extension (`extensions/sd-dynamic-prompts-neo/wildcards`) as text snippets. Requires the TagComplete extension for the suggestion list.
+
+- Type `++` in a prompt box: all wildcard files are listed (the order follows the TagComplete sort settings, by name by default). More characters narrow the list.
+- After you pick an entry, `++name` is replaced by the text of the file right away. The text after it moves back. The inserted text ends with a comma and a line break. Line breaks and `#` comment lines of the file are kept.
+- You can also type `++name`, `++(name with spaces)` or `++folder/name` by hand. It is replaced when the image is generated. Then the lines of the file are joined with commas and `#` comment lines are left out.
+- A file may contain `++other`, `$style` or `{a|b}` as well. Upper and lower case do not matter.
+
+The key characters are set in `PREFIX` in `javascript/style_vars_wildcards.js` and `scripts/style_vars_add.py` (change both).
+
 ## Examples
 
 <details>

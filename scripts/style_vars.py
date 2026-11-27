@@ -151,7 +151,7 @@ class StyleVars(scripts.Script):
     def title(self):
         return extn_name
 
-    def show(self, is_img2img: bool):
+    def show(self, is_img2img: bool):  # type: ignore
         return scripts.AlwaysVisible
 
     # def ui(self, is_img2img: bool) -> list[Component]:
@@ -173,7 +173,7 @@ class StyleVars(scripts.Script):
     ):
         if not check_enabled():
             return
-        style_names: list[str] = shared.prompt_styles.styles.keys()
+        style_names: list[str] = list(shared.prompt_styles.styles.keys())
         style_names = sorted(style_names, key=len, reverse=True)
 
         def rewrite_prompt(prompt: str, neg: bool, hires: bool, seed: int):
