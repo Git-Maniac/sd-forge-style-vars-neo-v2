@@ -2,9 +2,9 @@
 
 Use styles or parts of them as variables inside the prompt.
 
-It is made for SD-Forge-NEO from Haoming02: https://github.com/Haoming02/sd-webui-forge-classic
+It is compatible with SD-Forge-NEO from Haoming02: https://github.com/Haoming02/sd-webui-forge-classic
 
-Also compatible with TagAutocomplete from eduardoabreu81: https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo
+It is also compatible with TagAutocomplete from eduardoabreu81: https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo
 
 ## Motivation
 
