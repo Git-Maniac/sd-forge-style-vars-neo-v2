@@ -2,6 +2,10 @@
 
 Use styles or parts of them as variables inside the prompt.
 
+It is made for SD-Forge-NEO from Haoming02: https://github.com/Haoming02/sd-webui-forge-classic
+
+Also compatible with TagAutocomplete from eduardoabreu81: https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo
+
 ## Motivation
 
 This extension offers a more flexible use of styles. By using them as variables you can easily control the position of the styles more freely.
