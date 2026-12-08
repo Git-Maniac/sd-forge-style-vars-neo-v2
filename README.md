@@ -6,6 +6,16 @@ It is compatible with SD-Forge-NEO from Haoming02: https://github.com/Haoming02/
 
 It is also compatible with TagAutocomplete from eduardoabreu81: https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo
 
+## Install
+
+Go to the `extensions` folder of the WebUI and run:
+
+```
+git clone https://github.com/Git-Maniac/sd-forge-style-vars-neo-v2.git
+```
+
+Then restart the WebUI.
+
 ## Motivation
 
 This extension offers a more flexible use of styles. By using them as variables you can easily control the position of the styles more freely.
