@@ -16,6 +16,10 @@ git clone https://github.com/Git-Maniac/sd-forge-style-vars-neo-v2.git
 
 Then restart the WebUI.
 
+## Other extensions (optional)
+
+The extension works alone. The `++name` wildcard function needs two other extensions: it reads the wildcard files from the folder `wildcards` of [sd-dynamic-prompts-neo](https://github.com/abzaloff/sd-dynamic-prompts) and shows them with [sd-webui-tagcomplete-neo](https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo). Without them, only the wildcard function is missing.
+
 ## Motivation
 
 This extension offers a more flexible use of styles. By using them as variables you can easily control the position of the styles more freely.
