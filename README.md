@@ -10,7 +10,7 @@ It is also compatible with TagAutocomplete from eduardoabreu81: https://github.c
 
 1. Open Forge Neo
 2. Go to Extensions → Install from URL
-3. Paste:
+3. GitHub Repository URL -> Paste this:
    ```
    https://github.com/Git-Maniac/sd-forge-style-vars-neo-v2
    ```
